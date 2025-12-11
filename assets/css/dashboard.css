@@ -1,0 +1,528 @@
+/* ====================
+   DASHBOARD STYLES for Capstone Project
+   Compatible with SnapFolio Template
+   ==================== */
+
+/* Hero Section - Override for dashboard */
+.dashboard-hero.hero-section {
+    background: linear-gradient(135deg, #4361ee 0%, #3a0ca3 100%);
+    color: var(--contrast-color);
+    border-radius: 0 0 30px 30px;
+    padding: 4rem 0;
+    margin-bottom: 3rem;
+    border: none;
+}
+
+.dashboard-hero .display-5 {
+    font-weight: 800;
+    margin-bottom: 1rem;
+    color: var(--contrast-color);
+    font-family: var(--heading-font);
+}
+
+.dashboard-hero .lead {
+    opacity: 0.9;
+    font-size: 1.25rem;
+    margin-bottom: 1.5rem;
+    color: color-mix(in srgb, var(--contrast-color), transparent 15%);
+}
+
+.dashboard-hero .badge {
+    background-color: color-mix(in srgb, var(--contrast-color), transparent 85%);
+    color: var(--contrast-color);
+    border: 1px solid color-mix(in srgb, var(--contrast-color), transparent 70%);
+}
+
+/* Dashboard Cards - Using template's surface color */
+.dashboard-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+    border: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+    border-radius: 15px;
+    overflow: hidden;
+    background-color: var(--surface-color);
+    margin-bottom: 1.5rem;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    border-color: var(--accent-color);
+}
+
+.dashboard-card .card-body {
+    padding: 1.5rem;
+    position: relative;
+}
+
+.dashboard-card .card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--accent-color);
+    display: block;
+    text-align: center;
+}
+
+.dashboard-card .card-title {
+    font-weight: 600;
+    color: var(--heading-color);
+    margin-bottom: 0.75rem;
+    font-family: var(--heading-font);
+}
+
+.dashboard-card .card-text {
+    color: color-mix(in srgb, var(--default-color), transparent 30%);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 1rem;
+}
+
+/* Status Indicators */
+.status-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 5px;
+    vertical-align: middle;
+}
+
+.status-complete {
+    background-color: #2ecc71;
+}
+
+.status-inprogress {
+    background-color: #f39c12;
+}
+
+.status-pending {
+    background-color: #e74c3c;
+}
+
+.status-indicator {
+    font-size: 0.875rem;
+    color: color-mix(in srgb, var(--default-color), transparent 30%);
+    font-weight: 500;
+}
+
+/* Badges & Tags - Match template style */
+.featured-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 10;
+    font-size: 0.75rem;
+    padding: 0.25rem 0.75rem;
+    font-weight: 600;
+    border-radius: 50px;
+    background-color: var(--accent-color);
+    color: var(--contrast-color);
+}
+
+.language-badge {
+    font-size: 0.7rem;
+    margin: 0 2px 3px;
+    padding: 0.25rem 0.5rem;
+    display: inline-block;
+    border-radius: 4px;
+    background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
+    color: var(--accent-color);
+    border: 1px solid color-mix(in srgb, var(--accent-color), transparent 70%);
+}
+
+/* Progress Elements */
+.mark-bubble {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin: 0 auto 1rem;
+    background: color-mix(in srgb, var(--contrast-color), transparent 90%);
+    color: var(--contrast-color);
+    border: 3px solid color-mix(in srgb, var(--contrast-color), transparent 70%);
+}
+
+.mark-bubble span {
+    font-size: 0.8rem;
+    opacity: 0.8;
+    display: block;
+    color: var(--contrast-color);
+}
+
+.mark-bubble .h4 {
+    font-size: 1.5rem;
+    margin-bottom: 0;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--contrast-color);
+}
+
+/* Section Headers */
+.dashboard-section .section-header {
+    border-left: 5px solid var(--accent-color);
+    padding-left: 15px;
+    margin-bottom: 2rem;
+}
+
+.dashboard-section .section-header h2 {
+    margin-bottom: 0.5rem;
+    color: var(--heading-color);
+    font-weight: 700;
+    font-family: var(--heading-font);
+}
+
+.dashboard-section .section-header p {
+    color: color-mix(in srgb, var(--default-color), transparent 40%);
+    margin-bottom: 0;
+    font-size: 1rem;
+}
+
+/* Professional Presence Cards */
+.bg-light .card {
+    background: var(--surface-color);
+    border: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+    transition: border-color 0.3s;
+    border-radius: 10px;
+}
+
+.bg-light .card:hover {
+    border-color: var(--accent-color);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.bg-light .card-body {
+    padding: 2rem;
+    text-align: center;
+}
+
+.bg-light .display-6 {
+    margin-bottom: 1rem;
+    color: var(--accent-color);
+}
+
+/* Progress bars */
+.progress {
+    height: 6px;
+    background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
+    border-radius: 3px;
+    margin: 0.75rem 0;
+}
+
+.progress-bar {
+    background-color: var(--accent-color);
+    border-radius: 3px;
+}
+
+/* Checklist */
+.checklist-item {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.checklist-item:last-child {
+    border-bottom: none;
+}
+
+/* Button Styles for dashboard */
+.btn-outline-primary {
+    border: 2px solid var(--accent-color);
+    color: var(--accent-color);
+    background: transparent;
+    font-weight: 500;
+    border-radius: 6px;
+    transition: all 0.3s;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--accent-color);
+    color: var(--contrast-color);
+    transform: translateY(-2px);
+}
+
+/* Quick Links list */
+.list-group-item {
+    padding: 0.75rem 1rem;
+    border: none;
+    border-bottom: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+    background: transparent;
+    color: var(--default-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s;
+}
+
+.list-group-item:hover {
+    background-color: color-mix(in srgb, var(--accent-color), transparent 95%);
+    color: var(--accent-color);
+}
+
+.list-group-item:last-child {
+    border-bottom: none;
+}
+
+.list-group-item i.bi-chevron-right {
+    color: color-mix(in srgb, var(--default-color), transparent 50%);
+    font-size: 0.875rem;
+}
+
+.list-group-item:hover i.bi-chevron-right {
+    color: var(--accent-color);
+}
+
+/* Form Elements */
+.input-group {
+    margin: 1rem 0;
+}
+
+.input-group .form-control {
+    border: 1px solid color-mix(in srgb, var(--default-color), transparent 80%);
+    background-color: color-mix(in srgb, var(--surface-color), var(--background-color) 50%);
+    color: var(--default-color);
+    font-size: 0.875rem;
+    border-right: 0;
+    border-radius: 6px 0 0 6px;
+}
+
+.input-group .form-control:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 0.2rem color-mix(in srgb, var(--accent-color), transparent 80%);
+}
+
+.input-group .btn {
+    border: 1px solid color-mix(in srgb, var(--default-color), transparent 80%);
+    border-left: 0;
+    background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
+    color: var(--accent-color);
+    font-weight: 500;
+    border-radius: 0 6px 6px 0;
+}
+
+.input-group .btn:hover {
+    background-color: var(--accent-color);
+    color: var(--contrast-color);
+}
+
+/* Custom background classes for component cards */
+.bg-innovation {
+    background: linear-gradient(135deg, color-mix(in srgb, var(--surface-color), transparent 5%), var(--surface-color));
+    border-left: 4px solid #f39c12;
+}
+
+.bg-culture {
+    background: linear-gradient(135deg, color-mix(in srgb, var(--surface-color), transparent 5%), var(--surface-color));
+    border-left: 4px solid #3498db;
+}
+
+.bg-challenge {
+    background: linear-gradient(135deg, color-mix(in srgb, var(--surface-color), transparent 5%), var(--surface-color));
+    border-left: 4px solid #e74c3c;
+}
+
+.bg-photo {
+    background: linear-gradient(135deg, color-mix(in srgb, var(--surface-color), transparent 5%), var(--surface-color));
+    border-left: 4px solid #2ecc71;
+}
+
+/* Animation for progress ring */
+@keyframes pulse {
+    0% { 
+        transform: scale(1); 
+        box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent-color), transparent 40%);
+    }
+    70% { 
+        transform: scale(1.05); 
+        box-shadow: 0 0 0 10px color-mix(in srgb, var(--accent-color), transparent 0%);
+    }
+    100% { 
+        transform: scale(1); 
+        box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent-color), transparent 0%);
+    }
+}
+
+.progress-ring.animated {
+    animation: pulse 2s infinite;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .dashboard-hero.hero-section {
+        padding: 2.5rem 0;
+        border-radius: 0 0 20px 20px;
+    }
+    
+    .dashboard-hero .display-5 {
+        font-size: 2rem;
+    }
+    
+    .dashboard-hero .lead {
+        font-size: 1.1rem;
+    }
+    
+    .dashboard-card {
+        margin-bottom: 1.5rem;
+    }
+    
+    .mark-bubble {
+        width: 70px;
+        height: 70px;
+        margin-top: 1rem;
+    }
+    
+    .mark-bubble .h4 {
+        font-size: 1.25rem;
+    }
+    
+    .dashboard-section .section-header h2 {
+        font-size: 1.5rem;
+    }
+    
+    .featured-badge {
+        font-size: 0.65rem;
+        padding: 0.2rem 0.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .dashboard-card .card-body {
+        padding: 1.25rem;
+    }
+    
+    .dashboard-section .section-header {
+        padding-left: 10px;
+        border-left-width: 4px;
+        margin-bottom: 1.5rem;
+    }
+    
+    .list-group-item {
+        padding: 0.75rem 0.5rem;
+        font-size: 0.9rem;
+    }
+    
+    .bg-light .card-body {
+        padding: 1.5rem;
+    }
+    
+    .dashboard-card .card-icon {
+        font-size: 2rem;
+    }
+}
+
+/* Footer adjustments for dashboard */
+.dashboard-footer.footer {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+}
+
+.dashboard-footer .copyright {
+    font-size: 0.875rem;
+    color: color-mix(in srgb, var(--default-color), transparent 40%);
+}
+
+.dashboard-footer .credits {
+    font-size: 0.75rem;
+    color: color-mix(in srgb, var(--default-color), transparent 60%);
+    margin-top: 0.5rem;
+}
+
+/* Utility classes */
+.text-muted {
+    color: color-mix(in srgb, var(--default-color), transparent 40%) !important;
+}
+
+.font-weight-600 {
+    font-weight: 600;
+}
+
+.mb-0 {
+    margin-bottom: 0 !important;
+}
+
+.mt-0 {
+    margin-top: 0 !important;
+}
+
+.mb-1 {
+    margin-bottom: 0.25rem !important;
+}
+
+.mb-2 {
+    margin-bottom: 0.5rem !important;
+}
+
+.mb-3 {
+    margin-bottom: 1rem !important;
+}
+
+.mb-4 {
+    margin-bottom: 1.5rem !important;
+}
+
+.mb-5 {
+    margin-bottom: 2rem !important;
+}
+
+.mt-1 {
+    margin-top: 0.25rem !important;
+}
+
+.mt-2 {
+    margin-top: 0.5rem !important;
+}
+
+.mt-3 {
+    margin-top: 1rem !important;
+}
+
+.mt-4 {
+    margin-top: 1.5rem !important;
+}
+
+.mt-5 {
+    margin-top: 2rem !important;
+}
+
+.text-center {
+    text-align: center !important;
+}
+
+.text-start {
+    text-align: left !important;
+}
+
+.text-end {
+    text-align: right !important;
+}
+
+.d-flex {
+    display: flex !important;
+}
+
+.justify-content-between {
+    justify-content: space-between !important;
+}
+
+.align-items-center {
+    align-items: center !important;
+}
+
+.gap-2 {
+    gap: 0.5rem !important;
+}
+
+.gap-3 {
+    gap: 1rem !important;
+}
+
+.flex-wrap {
+    flex-wrap: wrap !important;
+}

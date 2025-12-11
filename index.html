@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Capstone Project - Frankline Machage</title>
+  <meta name="description" content="Capstone project portfolio">
+  
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+  
+  <!-- Simple Custom CSS -->
+  <style>
+    body {
+      background: #f8f9fa;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      min-height: 100vh;
+    }
+    
+    .dashboard-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    
+    .header {
+      background: linear-gradient(135deg, #4361ee 0%, #3a0ca3 100%);
+      color: white;
+      padding: 2rem 0;
+      border-radius: 0 0 20px 20px;
+      margin-bottom: 2rem;
+    }
+    
+    .header h1 {
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+    
+    .component-card {
+      background: white;
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+      transition: all 0.3s ease;
+      border: 1px solid #e9ecef;
+      height: 100%;
+    }
+    
+    .component-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      border-color: #4361ee;
+    }
+    
+    .component-card h3 {
+      color: #2d3748;
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+    
+    .component-card p {
+      color: #718096;
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+    
+    .card-icon {
+      font-size: 2.5rem;
+      color: #4361ee;
+      margin-bottom: 1rem;
+    }
+    
+    .marks-badge {
+      background: #4361ee;
+      color: white;
+      padding: 0.25rem 0.75rem;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    
+    .btn-view {
+      background: #4361ee;
+      color: white;
+      border: none;
+      padding: 0.5rem 1.5rem;
+      border-radius: 6px;
+      font-weight: 500;
+      text-decoration: none;
+      display: inline-block;
+      transition: all 0.3s;
+    }
+    
+    .btn-view:hover {
+      background: #3a0ca3;
+      color: white;
+      transform: translateY(-2px);
+    }
+    
+    .footer {
+      text-align: center;
+      margin-top: 3rem;
+      padding: 1.5rem 0;
+      color: #718096;
+      border-top: 1px solid #e9ecef;
+    }
+    
+    @media (max-width: 768px) {
+      .header {
+        padding: 1.5rem 0;
+        border-radius: 0 0 15px 15px;
+      }
+      
+      .header h1 {
+        font-size: 1.75rem;
+      }
+      
+      .component-card {
+        padding: 1.25rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <div class="dashboard-container">
+      <h1>Capstone Project</h1>
+      <p class="lead mb-0">Frankline Machage C027-01-1012/2022 | Dedan Kimathi University of Technology</p>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="dashboard-container">
+    
+    <!-- Introduction -->
+    <div class="row mb-4">
+      <div class="col-12">
+        <div class="component-card text-center">
+          <h2>Welcome to My Capstone Project</h2>
+          <p>This portfolio contains all required components for my capstone project. Click on any component below to view the details.</p>
+          <div class="d-flex flex-wrap justify-content-center gap-2">
+            <span class="badge bg-primary">10 Components</span>
+            <span class="badge bg-success">Complete Portfolio</span>
+            <span class="badge bg-info">Multilingual Content</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Capstone Components -->
+    <div class="row">
+      
+      <!-- Resume -->
+      <div class="col-md-6 col-lg-4">
+        <div class="component-card">
+          <div class="card-icon">
+            <i class="bi bi-file-earmark-person"></i>
+          </div>
+          <h3>Trilingual Résumé</h3>
+          <p>Up-to-date CV in Kiswahili, English, and one indigenous African language</p>
+          <a href="resume.html" class="btn-view">View Résumé</a>
+        </div>
+      </div>
+      
+      <!-- Autobiography -->
+      <div class="col-md-6 col-lg-4">
+        <div class="component-card">
+          <div class="card-icon">
+            <i class="bi bi-journal-bookmark"></i>
+          </div>
+          <h3>Autobiographical Essay</h3>
+          <p>20–30 page essay with presentation (8–12 slides)</p>
+          <a href="autobiography.html" class="btn-view">View Essay & Presentation</a>
+        </div>
+      </div>
+      
+      <!-- Innovation -->
+      <div class="col-md-6 col-lg-4">
+        <div class="component-card">
+          <div class="card-icon">
+            <i class="bi bi-cpu"></i>
+          </div>
+          <h3>Innovation/Invention</h3>
+          <p>Video (20 min) + presentation with multilingual abstracts</p>
+          <a href="innovation.html" class="btn-view">View Innovation</a>
+        </div>
+      </div>
+      
+      <!-- African Culture -->
+      <div class="col-md-6 col-lg-4">
+        <div class="component-card">
+          <div class="card-icon">
+            <i class="bi bi-globe-americas"></i>
+          </div>
+          <h3>African Culture</h3>
+          <p>Video + presentation on cultural aspect with relevance to specialization</p>
+          <a href="culture.html" class="btn-view">Explore Culture</a>
+        </div>
+      </div>
+      
+      <!-- Modern Challenge -->
+      <div class="col-md-6 col-lg-4">
+        <div class="component-card">
+          <div class="card-icon">
+            <i class="bi bi-exclamation-triangle"></i>
+          </div>
+          <h3>Modern Challenge</h3>
+          <p>20-minute video on societal challenge with proposed solution</p>
+          <a href="challenges.html" class="btn-view">View Challenge</a>
+        </div>
+      </div>
+      
+      <!-- Photographic Essay -->
+      <div class="col-md-6 col-lg-4">
+        <div class="component-card">
+          <div class="card-icon">
+            <i class="bi bi-camera"></i>
+          </div>
+          <h3>Photographic Essay</h3>
+          <p>10–20 photos on an issue in the African community with captions</p>
+          <a href="photo-assay.html" class="btn-view">View Gallery</a>
+        </div>
+      </div>
+      
+      <!-- Online Presence -->
+      <div class="col-md-6 col-lg-4">
+        <div class="component-card">
+          <div class="card-icon">
+            <i class="bi bi-link-45deg"></i>
+          </div>
+          <h3>Online Presence</h3>
+          <p>Five professionally relevant online platforms</p>
+          <a href="online-presence.html" class="btn-view">View Links</a>
+        </div>
+      </div>
+      
+     
+      
+      
+    </div>
+    
+    <!-- Quick Links -->
+    <div class="row mt-4">
+      <div class="col-12">
+        <div class="component-card">
+          <h3 class="text-center mb-4">Quick Access</h3>
+          <div class="row">
+            <div class="col-md-6">
+              <div class="d-grid gap-2">
+                <a href="resume.html" class="btn btn-outline-primary btn-lg">
+                  <i class="bi bi-download me-2"></i>Download All Documents
+                </a>
+                <a href="innovation.html#video" class="btn btn-outline-primary btn-lg">
+                  <i class="bi bi-play-circle me-2"></i>Watch All Videos
+                </a>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="d-grid gap-2">
+                <a href="portfolio-details.html" class="btn btn-outline-primary btn-lg">
+                  <i class="bi bi-laptop me-2"></i>View Technical Projects
+                </a>
+                <a href="mailto:machagefranklyn@gmail.com" class="btn btn-outline-primary btn-lg">
+                  <i class="bi bi-envelope me-2"></i>Contact for Submission
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <div class="dashboard-container">
+      <p>© 2025 Frankline Machage - Capstone Project | Dedan Kimathi University of Technology</p>
+      <p class="small">All rights reserved | <a href="mailto:machagefranklyn@gmail.com" class="text-decoration-none">machagefranklyn@gmail.com</a></p>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Simple JavaScript -->
+  <script>
+    // Remove any loading elements
+    document.addEventListener('DOMContentLoaded', function() {
+      // Simple page loaded confirmation
+      console.log('Capstone Dashboard loaded successfully');
+    });
+  </script>
+
+</body>
+</html> 

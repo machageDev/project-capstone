@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photographic Essay - Frankline Machage</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        body { 
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+        }
+        .header { 
+            background: linear-gradient(135deg, #4361ee 0%, #3a0ca3 100%); 
+            color: white; 
+            padding: 2.5rem 0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        .header h1 {
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        .back-btn { 
+            background: #4361ee; 
+            color: white; 
+            padding: 12px 30px; 
+            border-radius: 8px; 
+            text-decoration: none; 
+            margin: 20px 0; 
+            display: inline-block;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            border: none;
+            box-shadow: 0 4px 8px rgba(67, 97, 238, 0.3);
+        }
+        .back-btn:hover {
+            background: #3a0ca3;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(67, 97, 238, 0.4);
+            color: white;
+        }
+        .section-title {
+            background: #e7f1ff;
+            border-left: 4px solid #4361ee;
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin: 30px 0 20px 0;
+        }
+        .section-title h3 {
+            color: #2d3748;
+            margin: 0;
+        }
+        .photo-item { 
+            margin-bottom: 30px; 
+            border-radius: 12px; 
+            overflow: hidden; 
+            box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            background: white;
+        }
+        .photo-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(67, 97, 238, 0.15);
+        }
+        .photo-item img { 
+            width: 100%; 
+            height: 300px; 
+            object-fit: cover;
+            border-bottom: 2px solid #e9ecef;
+        }
+        .photo-caption { 
+            padding: 20px; 
+            background: white;
+        }
+        .photo-caption h5 {
+            color: #2d3748;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        .photo-caption .location {
+            color: #4361ee;
+            font-size: 0.9rem;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        .photo-caption p {
+            color: #4a5568;
+            margin-bottom: 0;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .essay-intro {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+            border: 1px solid #e9ecef;
+        }
+        .essay-intro h2 {
+            color: #2d3748;
+            border-bottom: 2px solid #4361ee;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+        .file-list {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            margin-top: 30px;
+            border: 1px solid #e9ecef;
+        }
+        @media (max-width: 768px) {
+            .header {
+                padding: 1.5rem 0;
+            }
+            .header h1 {
+                font-size: 1.8rem;
+            }
+            .photo-item {
+                margin-bottom: 20px;
+            }
+            .photo-item img {
+                height: 250px;
+            }
+            .photo-caption {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="container text-center">
+            <h1>Photographic Essay</h1>
+            <p class="lead">Digital Addiction Among African Youth</p>
+            <p class="mb-0">Frankline Machage | Capstone Project</p>
+        </div>
+    </div>
+
+    <div class="container mt-4">
+        <!-- Essay Introduction -->
+        <div class="essay-intro">
+            <h2>Photographic Essay: Digital Addiction Among African Youth</h2>
+            <p>This photographic essay documents the growing issue of digital addiction among urban youth in Kenya. Through 12 carefully selected photographs, it examines how excessive smartphone and social media use affects academic performance, family relationships, and mental health in African communities.</p>
+            <p><strong>Theme:</strong> Digital Addiction | <strong>Total Photos:</strong> 12 | <strong>Format:</strong> JPEG & WEBP</p>
+        </div>
+
+        <!-- PART A: THE PROBLEM -->
+        <div class="section-title">
+            <h3><i class="bi bi-exclamation-triangle me-2"></i> PART A: THE PROBLEM (Photos 1-4)</h3>
+        </div>
+
+        <div class="row photo-gallery">
+            <!-- Photo 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="photo-item">
+                    <img src="assets/images/photo1.webp" alt="Divided Family Time" onerror="this.src='https://via.placeholder.com/400x300/4361ee/ffffff?text=Photo+1'">
+                    <div class="photo-caption">
+                        <h5>PHOTO 1: Divided Family Time</h5>
+                        <div class="location">Location: Nairobi household dining area</div>
+                        <p><strong>Description:</strong> Family dinner where three young adults are on their phones instead of engaging with each other</p>
+                        <p><strong>Caption:</strong> "Smartphones replacing family conversations during evening meals"</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="photo-item">
+                    <img src="assets/images/photo2.jpeg" alt="Classroom Distraction" onerror="this.src='https://via.placeholder.com/400x300/3a0ca3/ffffff?text=Photo+2'">
+                    <div class="photo-caption">
+                        <h5>PHOTO 2: Classroom Distraction</h5>
+                        <div class="location">Location: University lecture hall, back rows</div>
+                        <p><strong>Description:</strong> Students scrolling through social media during a morning lecture</p>
+                        <p><strong>Caption:</strong> "Academic engagement compromised by constant digital interruptions"</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="photo-item">
+                    <img src="assets/images/photo3.jpeg" alt="Social Isolation" onerror="this.src='https://via.placeholder.com/400x300/4361ee/ffffff?text=Photo+3'">
+                    <div class="photo-caption">
+                        <h5>PHOTO 3: Social Isolation</h5>
+                        <div class="location">Location: University cafeteria</div>
+                        <p><strong>Description:</strong> Group of four friends sitting together, all looking at their individual phones</p>
+                        <p><strong>Caption:</strong> "Physical presence overshadowed by digital connections"</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 4 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="photo-item">
+                    <img src="assets/images/photo4.jpeg" alt="Sleep Disruption" onerror="this.src='https://via.placeholder.com/400x300/3a0ca3/ffffff?text=Photo+4'">
+                    <div class="photo-caption">
+                        <h5>PHOTO 4: Sleep Disruption</h5>
+                        <div class="location">Location: Student hostel room, nighttime</div>
+                        <p><strong>Description:</strong> Student lying in bed scrolling through phone in the dark, illuminated only by the screen's blue light</p>
+                        <p><strong>Caption:</strong> "Sleep patterns disrupted by late-night screen time, affecting next-day alertness"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PART B: THE CAUSES -->
+        <div class="section-title">
+            <h3><i class="bi bi-search me-2"></i> PART B: THE CAUSES (Photos 5-8)</h3>
+        </div>
+
+        <div class="row photo-gallery">
+            <!-- Photo 5 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="photo-item">
+                    <img src="assets/images/photo5.jpeg" alt="Accessible Technology" onerror="this.src='https://via.placeholder.com/400x300/4361ee/ffffff?text=Photo+5'">
+                    <div class="photo-caption">
+                        <h5>PHOTO 5: Accessible Technology</h5>
+                        <div class="location">Location: Local electronics market in Thika</div>
+                        <p><strong>Description:</strong> Street vendor displaying rows of affordable smartphones and charging accessories</p>
+                        <p><strong>Caption:</strong> "Easy and cheap access to devices fuels constant connectivity"</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 6 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="photo-item">
+                    <img src="assets/images/photo6.jpeg" alt="Digital Entertainment Hubs" onerror="this.src='https://via.placeholder.com/400x300/3a0ca3/ffffff?text=Photo+6'">
+                    <div class="photo-caption">
+                        <h5>PHOTO 6: Digital Entertainment Hubs</h5>
+                        <div class="location">Location: Cyber café in Dedan Kimathi University vicinity</div>
+                        <p><strong>Description:</strong> Packed room with young people playing online games or watching videos on computers</p>
+                        <p><strong>Caption:</strong> "Commercial spaces designed for extended digital immersion"</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 7 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="photo-item">
+                    <img src="assets/images/photo7.jpeg" alt="The Social Pressure" onerror="this.src='https://via.placeholder.com/400x300/4361ee/ffffff?text=Photo+7'">
+                    <div class="photo-caption">
+                        <h5>PHOTO 7: The Social Pressure</h5>
+                        <div class="location">Location: Billboard along Thika Road</div>
+                        <p><strong>Description:</strong> Large advertisement featuring social media influencers promoting a trendy lifestyle</p>
+                        <p><strong>Caption:</strong> "Marketing and social comparison create pressure to stay constantly online"</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 8 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="photo-item">
+                    <img src="assets/images/photo8.jpeg" alt="Enabling Infrastructure" onerror="this.src='https://via.placeholder.com/400x300/3a0ca3/ffffff?text=Photo+8'">
+                    <div class="photo-caption">
+                        <h5>PHOTO 8: Enabling Infrastructure</h5>
+                        <div class="location">Location: Base of a telecommunications mast near residential area</div>
+                        <p><strong>Description:</strong> Network infrastructure providing the high-speed internet that makes constant streaming possible</p>
+                        <p><strong>Caption:</strong> "The invisible infrastructure enabling 24/7 digital consumption"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PART C: SOLUTIONS & ALTERNATIVES -->
+        <div class="section-title">
+            <h3><i class="bi bi-lightbulb me-2"></i> PART C: SOLUTIONS & ALTERNATIVES (Photos 9-12)</h3>
+        </div>
+
+        <div class="row photo-gallery">
+            <!-- Photo 9 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="photo-item">
+                    <img src="assets/images/photo9.jpeg" alt="Community Awareness" onerror="this.src='https://via.placeholder.com/400x300/4361ee/ffffff?text=Photo+9'">
+                    <div class="photo-caption">
+                        <h5>PHOTO 9: Community Awareness</h5>
+                        <div class="location">Location: University seminar room</div>
+                        <p><strong>Description:</strong> Students attentively listening to a speaker at a workshop about "Digital Wellbeing"</p>
+                        <p><strong>Caption:</strong> "Educational initiatives raising awareness about healthy digital habits"</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 10 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="photo-item">
+                    <img src="assets/images/photo10.jpeg" alt="Reviving Traditional Connections" onerror="this.src='https://via.placeholder.com/400x300/3a0ca3/ffffff?text=Photo+10'">
+                    <div class="photo-caption">
+                        <h5>PHOTO 10: Reviving Traditional Connections</h5>
+                        <div class="location">Location: Family living room in a Nairobi home</div>
+                        <p><strong>Description:</strong> Parents and children engaged in a board game, with phones visibly set aside</p>
+                        <p><strong>Caption:</strong> "Intentional offline activities strengthen family bonds"</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 11 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="photo-item">
+                    <img src="assets/images/photo11.jpeg" alt="Tech-Assisted Discipline" onerror="this.src='https://via.placeholder.com/400x300/4361ee/ffffff?text=Photo+11'">
+                    <div class="photo-caption">
+                        <h5>PHOTO 11: Tech-Assisted Discipline</h5>
+                        <div class="location">Location: Close-up of a smartphone screen</div>
+                        <p><strong>Description:</strong> Screen showing the device's "Digital Wellbeing" dashboard with app timers and usage limits set</p>
+                        <p><strong>Caption:</strong> "Using technology itself to monitor and manage screen time"</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Photo 12 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="photo-item">
+                    <img src="assets/images/photo12.jpeg" alt="Active Alternatives" onerror="this.src='https://via.placeholder.com/400x300/3a0ca3/ffffff?text=Photo+12'">
+                    <div class="photo-caption">
+                        <h5>PHOTO 12: Active Alternatives</h5>
+                        <div class="location">Location: University football pitch</div>
+                        <p><strong>Description:</strong> Group of students actively playing a football match, focused on the game</p>
+                        <p><strong>Caption:</strong> "Physical recreation provides a healthy outlet for energy and socialization"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Image Files List -->
+        <div class="file-list">
+            <h4><i class="bi bi-folder me-2"></i> Image Files in Your Project</h4>
+            <div class="row">
+                <div class="col-md-4">
+                    <ul class="mb-3">
+                        <li>photo1.webp - Divided Family Time</li>
+                        <li>photo2.jpeg - Classroom Distraction</li>
+                        <li>photo3.jpeg - Social Isolation</li>
+                        <li>photo4.jpeg - Sleep Disruption</li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <ul class="mb-3">
+                        <li>photo5.jpeg - Accessible Technology</li>
+                        <li>photo6.jpeg - Digital Entertainment Hubs</li>
+                        <li>photo7.jpeg - The Social Pressure</li>
+                        <li>photo8.jpeg - Enabling Infrastructure</li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <ul class="mb-3">
+                        <li>photo9.jpeg - Community Awareness</li>
+                        <li>photo10.jpeg - Reviving Traditional Connections</li>
+                        <li>photo11.jpeg - Tech-Assisted Discipline</li>
+                        <li>photo12.jpeg - Active Alternatives</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="text-muted"><strong>Total:</strong> 12 photographs | <strong>Theme:</strong> Digital Addiction Among African Youth</p>
+            <p class="text-muted small"><strong>Path:</strong> assets/images/ folder</p>
+        </div>
+
+        <!-- Back to Dashboard -->
+        <div class="text-center mt-4 mb-5">
+            <a href="index.html" class="back-btn">
+                <i class="bi bi-arrow-left me-2"></i> Back to Dashboard
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="text-center py-4" style="color: #718096; border-top: 1px solid #e9ecef;">
+        <div class="container">
+            <p class="mb-0">© 2025 Frankline Machage - Photographic Essay Component | Dedan Kimathi University of Technology</p>
+        </div>
+    </div>
+</body>
+</html>

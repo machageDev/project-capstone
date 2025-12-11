@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autobiographical Essay - Frankline Machage</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        body { 
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+        }
+        .header { 
+            background: linear-gradient(135deg, #4361ee 0%, #3a0ca3 100%); 
+            color: white; 
+            padding: 2.5rem 0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        .header h1 {
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        .back-btn { 
+            background: #4361ee; 
+            color: white; 
+            padding: 12px 30px; 
+            border-radius: 8px; 
+            text-decoration: none; 
+            margin: 20px 0; 
+            display: inline-block;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            border: none;
+            box-shadow: 0 4px 8px rgba(67, 97, 238, 0.3);
+        }
+        .back-btn:hover {
+            background: #3a0ca3;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(67, 97, 238, 0.4);
+            color: white;
+        }
+        .file-box { 
+            background: white;
+            border: 2px solid #4361ee; 
+            padding: 30px; 
+            border-radius: 12px; 
+            margin: 25px 0; 
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+        .file-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(67, 97, 238, 0.15);
+        }
+        .file-box h2 {
+            color: #2d3748;
+            border-bottom: 2px solid #4361ee;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .file-box h2 i {
+            color: #4361ee;
+        }
+        .btn-download {
+            background: linear-gradient(135deg, #4361ee 0%, #3a0ca3 100%);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(67, 97, 238, 0.3);
+        }
+        .btn-download:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(67, 97, 238, 0.4);
+            color: white;
+        }
+        .btn-outline-blue {
+            border: 2px solid #4361ee;
+            color: #4361ee;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        .btn-outline-blue:hover {
+            background: #4361ee;
+            color: white;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .chapter-box {
+            background: #e7f1ff;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 15px 0;
+            border-left: 4px solid #3a0ca3;
+        }
+        .chapter-box h5 {
+            color: #2d3748;
+            margin-bottom: 10px;
+        }
+        .essay-overview {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+            border: 1px solid #e9ecef;
+        }
+        @media (max-width: 768px) {
+            .header {
+                padding: 1.5rem 0;
+            }
+            .header h1 {
+                font-size: 1.8rem;
+            }
+            .file-box {
+                padding: 20px;
+            }
+            .btn-download, .btn-outline-blue {
+                width: 100%;
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="container text-center">
+            <h1>Autobiographical Essay</h1>
+            <p class="lead">My Life Journey: From Childhood to University</p>
+            <p class="mb-0">Frankline Machage | Capstone Project</p>
+        </div>
+    </div>
+
+    <div class="container mt-4">
+        <!-- Essay Overview -->
+        <div class="essay-overview">
+            <h2>Autobiographical Essay Overview</h2>
+            <p><strong>Title:</strong> My Life Journey: From Childhood Dreams to University Aspirations</p>
+            <p><strong>Length:</strong> 20-30 page essay as required by capstone guidelines</p>
+            <p><strong>Format:</strong> Microsoft Word Document (.docx)</p>
+            <p><strong>Content:</strong> Personal narrative covering childhood, education, challenges, achievements, and future aspirations</p>
+        </div>
+
+        <!-- Essay Document -->
+        <div class="file-box">
+            <h2><i class="bi bi-file-word me-2"></i> Autobiographical Essay Document</h2>
+            <p><strong>File:</strong> autobiography essay.docx</p>
+            <p class="text-muted">Complete 20-30 page autobiographical essay detailing my personal and educational journey</p>
+            
+            <div class="mt-3 d-flex flex-wrap gap-3">
+                <a href="documents/autobiography essay.docx" class="btn-download" download>
+                    <i class="bi bi-download me-2"></i> Download Essay (DOCX)
+                </a>
+                <a href="documents/autobiography essay.docx" class="btn-outline-blue">
+                    <i class="bi bi-eye me-2"></i> Open Essay
+                </a>
+            </div>
+            
+            <div class="alert alert-info mt-4">
+                <h6><i class="bi bi-info-circle me-2"></i> Document Preview:</h6>
+                <p class="mb-0">If the document doesn't display inline, please download it and open with Microsoft Word or compatible software.</p>
+            </div>
+        </div>
+
+        <!-- Presentation -->
+        <div class="file-box">
+            <h2><i class="bi bi-file-ppt me-2"></i> Autobiography Presentation</h2>
+            <p><strong>File:</strong> Frankline_Machage_Autobiography_Presentation.pptx</p>
+            <p class="text-muted">8-12 slide presentation summarizing my autobiography for class presentation</p>
+            
+            <div class="mt-3 d-flex flex-wrap gap-3">
+                <a href="presentation/Frankline_Machage_Autobiography_Presentation.pptx" class="btn-download" download>
+                    <i class="bi bi-download me-2"></i> Download Presentation
+                </a>
+                <a href="presentation/Frankline_Machage_Autobiography_Presentation.pptx" class="btn-outline-blue">
+                    <i class="bi bi-eye me-2"></i> Open Presentation
+                </a>
+            </div>
+        </div>
+
+        <!-- Essay Chapters -->
+        <div class="file-box">
+            <h2><i class="bi bi-journal-bookmark me-2"></i> Essay Structure</h2>
+            <p>The autobiographical essay is organized into the following chapters:</p>
+            
+            <div class="chapter-box">
+                <h5>Chapter 1: Early Years</h5>
+                <p class="mb-0">Childhood experiences, family background, and early education in Nakuru</p>
+            </div>
+            
+            <div class="chapter-box">
+                <h5>Chapter 2: Educational Journey</h5>
+                <p class="mb-0">Primary and secondary school experiences, academic achievements, and challenges</p>
+            </div>
+            
+            <div class="chapter-box">
+                <h5>Chapter 3: Discovering Technology</h5>
+                <p class="mb-0">First encounters with computers, developing passion for technology, and early projects</p>
+            </div>
+            
+            <div class="chapter-box">
+                <h5>Chapter 4: University Life</h5>
+                <p class="mb-0">Admission to Dedan Kimathi University, experiences in Business Information Technology program</p>
+            </div>
+            
+            <div class="chapter-box">
+                <h5>Chapter 5: Personal Growth</h5>
+                <p class="mb-0">Challenges overcome, skills developed, and personal transformation during university years</p>
+            </div>
+            
+            <div class="chapter-box">
+                <h5>Chapter 6: Future Aspirations</h5>
+                <p class="mb-0">Career goals, ambitions, and how education shapes future plans in technology field</p>
+            </div>
+        </div>
+
+        <!-- Key Themes -->
+        <div class="file-box">
+            <h2><i class="bi bi-lightbulb me-2"></i> Key Themes Explored</h2>
+            <ul class="mb-3">
+                <li>Education as a transformative force in personal development</li>
+                <li>Technology as a catalyst for career aspirations</li>
+                <li>Overcoming challenges in the educational journey</li>
+                <li>Family and community support in achieving academic goals</li>
+                <li>Cultural identity and its influence on personal growth</li>
+                <li>Balancing academic pursuits with personal development</li>
+                <li>The role of mentorship in shaping career paths</li>
+            </ul>
+        </div>
+
+      
+
+        <div class="text-center mt-4 mb-5">
+            <a href="index.html" class="back-btn">
+                <i class="bi bi-arrow-left me-2"></i> Back to Dashboard
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="text-center py-4" style="color: #718096; border-top: 1px solid #e9ecef;">
+        <div class="container">
+            <p class="mb-0">© 2025 Frankline Machage - Autobiographical Essay Component | Dedan Kimathi University of Technology</p>
+        </div>
+    </div>
+</body>
+</html>
