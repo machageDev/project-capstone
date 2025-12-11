@@ -63,37 +63,59 @@
         .file-box h2 i {
             color: #4361ee;
         }
+        .btn-view {
+            background: #28a745;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(40, 167, 69, 0.3);
+            text-decoration: none;
+            display: inline-block;
+            margin-right: 10px;
+        }
+        .btn-view:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(40, 167, 69, 0.4);
+            color: white;
+            background: #218838;
+        }
         .btn-download {
             background: linear-gradient(135deg, #4361ee 0%, #3a0ca3 100%);
             color: white;
             border: none;
-            padding: 12px 25px;
-            border-radius: 8px;
+            padding: 10px 20px;
+            border-radius: 6px;
             font-weight: 500;
             transition: all 0.3s ease;
             box-shadow: 0 4px 8px rgba(67, 97, 238, 0.3);
+            text-decoration: none;
+            display: inline-block;
         }
         .btn-download:hover {
             transform: translateY(-2px);
             box-shadow: 0 6px 12px rgba(67, 97, 238, 0.4);
             color: white;
         }
-        .btn-outline-blue {
-            border: 2px solid #4361ee;
-            color: #4361ee;
-            padding: 12px 25px;
-            border-radius: 8px;
-            font-weight: 500;
-            transition: all 0.3s ease;
-        }
-        .btn-outline-blue:hover {
-            background: #4361ee;
-            color: white;
-        }
         .container {
             max-width: 1200px;
             margin: 0 auto;
             padding: 20px;
+        }
+        .document-viewer, .presentation-viewer {
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            overflow: hidden;
+            margin: 20px 0;
+            height: 500px;
+            display: none; /* Hidden by default */
+        }
+        .document-viewer iframe, .presentation-viewer iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
         }
         .chapter-box {
             background: #e7f1ff;
@@ -124,9 +146,14 @@
             .file-box {
                 padding: 20px;
             }
-            .btn-download, .btn-outline-blue {
+            .btn-view, .btn-download {
+                display: block;
                 width: 100%;
                 margin-bottom: 10px;
+                margin-right: 0;
+            }
+            .document-viewer, .presentation-viewer {
+                height: 300px;
             }
         }
     </style>
@@ -156,18 +183,25 @@
             <p><strong>File:</strong> autobiography essay.docx</p>
             <p class="text-muted">Complete 20-30 page autobiographical essay detailing my personal and educational journey</p>
             
-            <div class="mt-3 d-flex flex-wrap gap-3">
-                <a href="documents/autobiography essay.docx" class="btn-download" download>
-                    <i class="bi bi-download me-2"></i> Download Essay (DOCX)
-                </a>
-                <a href="documents/autobiography essay.docx" class="btn-outline-blue">
-                    <i class="bi bi-eye me-2"></i> Open Essay
-                </a>
+            <!-- Document Viewer (Hidden by default) -->
+            <div class="document-viewer" id="essay-viewer">
+                <iframe 
+                    src="https://docs.google.com/document/d/175-cRSYGsg1jFrAJEMKKC9o4JBrSCHVx/preview?embedded=true"
+                    allowfullscreen>
+                </iframe>
             </div>
             
-            <div class="alert alert-info mt-4">
-                <h6><i class="bi bi-info-circle me-2"></i> Document Preview:</h6>
-                <p class="mb-0">If the document doesn't display inline, please download it and open with Microsoft Word or compatible software.</p>
+            <div class="mt-3">
+                <!-- View Button -->
+                <button class="btn-view" onclick="toggleViewer('essay-viewer')">
+                    <i class="bi bi-eye"></i> View Essay
+                </button>
+                
+                <!-- Download Button -->
+                <a href="https://docs.google.com/document/d/175-cRSYGsg1jFrAJEMKKC9o4JBrSCHVx/export?format=docx" 
+                   class="btn-download" download="autobiography_essay_Frankline_Machage.docx">
+                    <i class="bi bi-download"></i> Download Essay
+                </a>
             </div>
         </div>
 
@@ -177,12 +211,24 @@
             <p><strong>File:</strong> Frankline_Machage_Autobiography_Presentation.pptx</p>
             <p class="text-muted">8-12 slide presentation summarizing my autobiography for class presentation</p>
             
-            <div class="mt-3 d-flex flex-wrap gap-3">
-                <a href="presentation/Frankline_Machage_Autobiography_Presentation.pptx" class="btn-download" download>
-                    <i class="bi bi-download me-2"></i> Download Presentation
-                </a>
-                <a href="presentation/Frankline_Machage_Autobiography_Presentation.pptx" class="btn-outline-blue">
-                    <i class="bi bi-eye me-2"></i> Open Presentation
+            <!-- Presentation Viewer (Hidden by default) -->
+            <div class="presentation-viewer" id="presentation-viewer">
+                <iframe 
+                    src="https://docs.google.com/presentation/d/1buiTg1Ew4Uvv_9T01myVvNusQcdXW2KX/preview?embedded=true"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            
+            <div class="mt-3">
+                <!-- View Button -->
+                <button class="btn-view" onclick="toggleViewer('presentation-viewer')">
+                    <i class="bi bi-eye"></i> View Presentation
+                </button>
+                
+                <!-- Download Button -->
+                <a href="https://docs.google.com/presentation/d/1buiTg1Ew4Uvv_9T01myVvNusQcdXW2KX/export/pptx" 
+                   class="btn-download" download="Frankline_Machage_Autobiography_Presentation.pptx">
+                    <i class="bi bi-download"></i> Download Presentation
                 </a>
             </div>
         </div>
@@ -237,8 +283,6 @@
             </ul>
         </div>
 
-      
-
         <div class="text-center mt-4 mb-5">
             <a href="index.html" class="back-btn">
                 <i class="bi bi-arrow-left me-2"></i> Back to Dashboard
@@ -252,5 +296,23 @@
             <p class="mb-0">© 2025 Frankline Machage - Autobiographical Essay Component | Dedan Kimathi University of Technology</p>
         </div>
     </div>
+
+    <script>
+        // Function to toggle viewer visibility
+        function toggleViewer(viewerId) {
+            const viewer = document.getElementById(viewerId);
+            const isVisible = viewer.style.display === 'block';
+            
+            // Hide all viewers first
+            document.querySelectorAll('.document-viewer, .presentation-viewer').forEach(v => {
+                v.style.display = 'none';
+            });
+            
+            // Toggle the clicked viewer
+            if (!isVisible) {
+                viewer.style.display = 'block';
+            }
+        }
+    </script>
 </body>
 </html>

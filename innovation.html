@@ -8,8 +8,8 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
     <style>
         body { 
-            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background: #f5f7fa; 
             min-height: 100vh;
         }
         .header { 
@@ -41,48 +41,80 @@
             box-shadow: 0 6px 12px rgba(67, 97, 238, 0.4);
             color: white;
         }
-        .file-box { 
+        .document-card { 
             background: white;
             border: 2px solid #4361ee; 
-            padding: 30px; 
             border-radius: 12px; 
-            margin: 25px 0; 
+            padding: 25px; 
+            margin-bottom: 25px;
             box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
-            transition: all 0.3s ease;
+            transition: transform 0.3s ease;
         }
-        .file-box:hover {
+        .document-card:hover {
             transform: translateY(-5px);
-            box-shadow: 0 10px 20px rgba(67, 97, 238, 0.15);
-        }
-        .file-box h2 {
-            color: #2d3748;
-            border-bottom: 2px solid #4361ee;
-            padding-bottom: 10px;
-            margin-bottom: 20px;
-        }
-        .file-box h2 i {
-            color: #4361ee;
         }
         .video-container { 
             border-radius: 10px; 
             overflow: hidden; 
             margin: 25px 0;
             border: 3px solid #e9ecef;
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+            height: 0;
         }
-        video { 
-            width: 100%; 
-            border-radius: 10px; 
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        .document-viewer {
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            overflow: hidden;
+            margin: 20px 0;
+            height: 600px;
+            display: none; /* Hidden by default */
+        }
+        .document-viewer iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        .btn-view {
+            background: #28a745;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(40, 167, 69, 0.3);
+            text-decoration: none;
+            display: inline-block;
+            margin-right: 10px;
+            cursor: pointer;
+        }
+        .btn-view:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(40, 167, 69, 0.4);
+            color: white;
+            background: #218838;
         }
         .btn-download {
             background: linear-gradient(135deg, #4361ee 0%, #3a0ca3 100%);
             color: white;
             border: none;
-            padding: 12px 25px;
-            border-radius: 8px;
+            padding: 10px 20px;
+            border-radius: 6px;
             font-weight: 500;
             transition: all 0.3s ease;
             box-shadow: 0 4px 8px rgba(67, 97, 238, 0.3);
+            text-decoration: none;
+            display: inline-block;
+            cursor: pointer;
         }
         .btn-download:hover {
             transform: translateY(-2px);
@@ -92,10 +124,14 @@
         .btn-outline-blue {
             border: 2px solid #4361ee;
             color: #4361ee;
-            padding: 12px 25px;
-            border-radius: 8px;
+            padding: 10px 20px;
+            border-radius: 6px;
             font-weight: 500;
             transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            margin-right: 10px;
+            cursor: pointer;
         }
         .btn-outline-blue:hover {
             background: #4361ee;
@@ -106,17 +142,43 @@
             margin: 0 auto;
             padding: 20px;
         }
-        .feature-list {
+        .language-badge {
+            display: inline-block;
+            background: #4361ee;
+            color: white;
+            padding: 3px 10px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            margin-right: 5px;
+            margin-bottom: 5px;
+        }
+        .content-section {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 4px solid #3a0ca3;
+        }
+        .content-section h5 {
+            color: #2d3748;
+            margin-bottom: 15px;
+        }
+        .feature-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 15px;
+            margin-top: 15px;
         }
         .feature-item {
             background: white;
-            padding: 20px;
+            padding: 15px;
             border-radius: 8px;
             border-left: 4px solid #4361ee;
             box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+        }
+        .feature-item h6 {
+            color: #2d3748;
+            margin-bottom: 5px;
         }
         .workflow-step {
             background: #e7f1ff;
@@ -128,6 +190,13 @@
         .workflow-step h6 {
             color: #2d3748;
             margin-bottom: 5px;
+        }
+        .tech-stack-item {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 10px 0;
+            border-left: 4px solid #28a745;
         }
         .future-features {
             background: #fff3cd;
@@ -143,14 +212,19 @@
             .header h1 {
                 font-size: 1.8rem;
             }
-            .file-box {
-                padding: 20px;
+            .document-viewer {
+                height: 400px;
             }
-            .btn-download {
+            .video-container {
+                margin: 15px 0;
+            }
+            .btn-view, .btn-download, .btn-outline-blue {
+                display: block;
                 width: 100%;
                 margin-bottom: 10px;
+                margin-right: 0;
             }
-            .feature-list {
+            .feature-grid {
                 grid-template-columns: 1fr;
             }
         }
@@ -167,73 +241,125 @@
 
     <div class="container mt-4">
         <!-- Video Section -->
-        <div class="file-box">
-            <h2><i class="bi bi-play-circle me-2"></i> Innovation Video</h2>
+        <div class="document-card">
+            <h3><i class="bi bi-play-circle me-2"></i> Innovation Video</h3>
             <p><strong>20-minute video presentation of Helawork System</strong></p>
             
             <div class="video-container">
-                <video controls poster="assets/img/favicon.png">
-                    <source src="assets/videos/innovation.mp4" type="video/mp4">
-                    <source src="assets/videos/innobation.mp4" type="video/mp4">
-                    Your browser does not support the video tag. Please download the video instead.
-                </video>
+                <iframe 
+                    src="https://drive.google.com/file/d/1gb0kq0b0XBnyhE61W9CX5WTZX2CXrubn/preview"
+                    allow="autoplay; encrypted-media; fullscreen"
+                    allowfullscreen>
+                </iframe>
             </div>
             
-            <div class="mt-3 d-flex flex-wrap gap-2">
-                <a href="assets/video/sinnovation.mp4" class="btn-download" download>
+            <div class="mt-3">
+                <a href="https://drive.google.com/uc?export=download&id=1gb0kq0b0XBnyhE61W9CX5WTZX2CXrubn" 
+                   class="btn-download" download="helawork_innovation_video.mp4">
                     <i class="bi bi-download me-2"></i> Download Video (MP4)
                 </a>
+                <a href="https://drive.google.com/file/d/1gb0kq0b0XBnyhE61W9CX5WTZX2CXrubn/view" 
+                   class="btn-outline-blue" target="_blank">
+                    <i class="bi bi-box-arrow-up-right me-2"></i> Open in Google Drive
+                </a>
+            </div>
+            
+            <div class="alert alert-info mt-3 mb-0">
+                <i class="bi bi-info-circle me-2"></i> This 20-minute video presentation explains the Helawork freelancing platform, its features, workflow, and technology stack.
             </div>
         </div>
 
         <!-- Presentation Section -->
-        <div class="file-box">
-            <h2><i class="bi bi-file-ppt me-2"></i> Helawork Innovation Presentation</h2>
+        <div class="document-card">
+            <h3><i class="bi bi-file-ppt me-2"></i> Helawork Innovation Presentation</h3>
             <p><strong>Presentation File:</strong> Helawork_Innovation_Presentation.pptx</p>
-            <p class="text-muted">Complete presentation with system architecture, features, and implementation details</p>
+            <p>Complete presentation with system architecture, features, and implementation details</p>
             
-            <div class="mt-3 d-flex flex-wrap gap-3">
-                <a href="assets/presentations/Helawork_Innovation_Presentation.pptx" class="btn-download" download>
-                    <i class="bi bi-download me-2"></i> Download Presentation
+            <!-- Document Viewer for PPT -->
+            <div class="document-viewer" id="ppt-viewer">
+                <iframe 
+                    src="https://docs.google.com/presentation/d/1JOk4MAeLsKU1BDMhSvfUfGL7zop0m1tm/preview?embedded=true"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            
+            <div class="mt-3">
+                <button class="btn-view" onclick="toggleViewer('ppt-viewer')">
+                    <i class="bi bi-eye me-2"></i> View Presentation
+                </button>
+                
+                <a href="https://docs.google.com/presentation/d/1JOk4MAeLsKU1BDMhSvfUfGL7zop0m1tm/export/pptx" 
+                   class="btn-download" download="helawork_innovation_presentation.pptx">
+                    <i class="bi bi-download me-2"></i> Download PPT
                 </a>
-                <a href="assets/presentations/Helawork_Innovation_Presentation.pptx" class="btn-outline-blue">
-                    <i class="bi bi-eye me-2"></i> Open Presentation
+                
+                <a href="https://docs.google.com/presentation/d/1JOk4MAeLsKU1BDMhSvfUfGL7zop0m1tm/edit?usp=sharing" 
+                   class="btn-outline-blue" target="_blank">
+                    <i class="bi bi-box-arrow-up-right me-2"></i> Open in Google Slides
                 </a>
+            </div>
+            
+            <div class="alert alert-warning mt-3 mb-0">
+                <i class="bi bi-exclamation-triangle me-2"></i> For best experience, view in Google Slides or download and open with PowerPoint.
             </div>
         </div>
 
-        <!-- Helawork Document Section -->
-        <div class="file-box">
-            <h2><i class="bi bi-file-word me-2"></i> Helawork Abstract</h2>
+        <!-- Document Section -->
+        <div class="document-card">
+            <h3><i class="bi bi-file-word me-2"></i> Helawork Abstract (3 Languages)</h3>
             <p><strong>Document File:</strong> helawork.docx</p>
-            <p class="text-muted">Having 3 languages</p>
+            <p>Abstract document on the Helawork platform in three languages</p>
             
-            <div class="mt-3 d-flex flex-wrap gap-3">
-                <a href="assets/documents/helawork.docx" class="btn-download" download>
-                    <i class="bi bi-download me-2"></i> Download Document
+            <div class="mt-2 mb-3">
+                <span class="language-badge">English</span>
+                <span class="language-badge">Swahili</span>
+                <span class="language-badge">Kisii</span>
+            </div>
+            
+            <!-- Document Viewer for DOC -->
+            <div class="document-viewer" id="doc-viewer">
+                <iframe 
+                    src="https://docs.google.com/document/d/19I0mCfhDbdpsPCgXtW_Kw1JmR4tmzjNf/preview?embedded=true"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            
+            <div class="mt-3">
+                <button class="btn-view" onclick="toggleViewer('doc-viewer')">
+                    <i class="bi bi-eye me-2"></i> View Document
+                </button>
+                
+                <a href="https://docs.google.com/document/d/19I0mCfhDbdpsPCgXtW_Kw1JmR4tmzjNf/export?format=docx" 
+                   class="btn-download" download="helawork_abstract.docx">
+                    <i class="bi bi-download me-2"></i> Download DOC
                 </a>
-                <a href="assets/documents/helawork.docx" class="btn-outline-blue">
-                    <i class="bi bi-eye me-2"></i> Open Document
+                
+                <a href="https://docs.google.com/document/d/19I0mCfhDbdpsPCgXtW_Kw1JmR4tmzjNf/edit?usp=sharing" 
+                   class="btn-outline-blue" target="_blank">
+                    <i class="bi bi-box-arrow-up-right me-2"></i> Open in Google Docs
                 </a>
+            </div>
+            
+            <div class="alert alert-info mt-3 mb-0">
+                <i class="bi bi-translate me-2"></i> This abstract document is available in three languages: English, Swahili, and Kisii for broader accessibility.
             </div>
         </div>
 
         <!-- What is Helawork? -->
-        <div class="file-box">
-            <h2><i class="bi bi-info-circle me-2"></i> What is Helawork?</h2>
-            <p>Helawork is a digital freelancing platform that connects Kenyan clients with skilled freelancers in a structured, reliable, and transparent way.</p>
-            <div class="alert alert-info">
-                <h6><i class="bi bi-lightbulb me-2"></i> Core Concept:</h6>
-                <p class="mb-0">A safe digital workspace where freelancers can find work and clients can find skilled professionals, with built-in payment security through Paystack (10% commission model).</p>
+        <div class="content-section">
+            <h5><i class="bi bi-info-circle me-2"></i> What is Helawork?</h5>
+            <p class="mb-3">Helawork is a digital freelancing platform that connects Kenyan clients with skilled freelancers in a structured, reliable, and transparent way.</p>
+            <div class="alert alert-info mb-0">
+                <i class="bi bi-lightbulb me-2"></i> <strong>Core Concept:</strong> A safe digital workspace where freelancers can find work and clients can find skilled professionals, with built-in payment security through Paystack (10% commission model).
             </div>
         </div>
 
         <!-- EXISTING FEATURES -->
-        <div class="file-box">
-            <h2><i class="bi bi-check-circle me-2"></i> Existing Features</h2>
+        <div class="content-section">
+            <h5><i class="bi bi-check-circle me-2"></i> Existing Features</h5>
             <p>These are the currently implemented and working features of Helawork:</p>
             
-            <div class="feature-list mt-4">
+            <div class="feature-grid">
                 <div class="feature-item">
                     <h6><i class="bi bi-plus-circle me-2"></i> Task Posting</h6>
                     <p class="small mb-0">Clients create tasks with clear details, budgets, and deadlines</p>
@@ -274,8 +400,9 @@
         </div>
 
         <!-- Workflow -->
-        <div class="file-box">
-            <h2><i class="bi bi-diagram-3 me-2"></i> Helawork Workflow</h2>
+        <div class="content-section">
+            <h5><i class="bi bi-diagram-3 me-2"></i> Helawork Workflow</h5>
+            
             <div class="workflow-step">
                 <h6>Step 1: Client Posts Task</h6>
                 <p class="mb-0 small">Client creates task with description, budget, and deadline</p>
@@ -307,36 +434,44 @@
         </div>
 
         <!-- Technology Stack -->
-        <div class="file-box">
-            <h2><i class="bi bi-code-slash me-2"></i> Technology Stack</h2>
-            <div class="row">
-                <div class="col-md-6">
-                    <h6>Frontend:</h6>
-                    <p><i class="bi bi-check-lg text-success me-2"></i> Flutter (Android, iOS, Web)</p>
-                    
-                    <h6 class="mt-3">Backend:</h6>
-                    <p><i class="bi bi-check-lg text-success me-2"></i> Django (Python framework)</p>
-                    
-                    <h6 class="mt-3">Database:</h6>
-                    <p><i class="bi bi-check-lg text-success me-2"></i> PostgreSQL</p>
-                </div>
-                <div class="col-md-6">
-                    <h6>Payment Integration:</h6>
-                    <p><i class="bi bi-check-lg text-success me-2"></i> Paystack API</p>
-                    
-                    <h6 class="mt-3">API Architecture:</h6>
-                    <p><i class="bi bi-check-lg text-success me-2"></i> Django REST Framework</p>
-                    
-                    <h6 class="mt-3">Version Control:</h6>
-                    <p><i class="bi bi-check-lg text-success me-2"></i> Git & GitHub</p>
-                </div>
+        <div class="content-section">
+            <h5><i class="bi bi-code-slash me-2"></i> Technology Stack</h5>
+            
+            <div class="tech-stack-item">
+                <h6>Frontend:</h6>
+                <p class="mb-0"><i class="bi bi-check-lg text-success me-2"></i> Flutter (Android, iOS, Web)</p>
+            </div>
+            
+            <div class="tech-stack-item">
+                <h6>Backend:</h6>
+                <p class="mb-0"><i class="bi bi-check-lg text-success me-2"></i> Django (Python framework)</p>
+            </div>
+            
+            <div class="tech-stack-item">
+                <h6>Database:</h6>
+                <p class="mb-0"><i class="bi bi-check-lg text-success me-2"></i> PostgreSQL</p>
+            </div>
+            
+            <div class="tech-stack-item">
+                <h6>Payment Integration:</h6>
+                <p class="mb-0"><i class="bi bi-check-lg text-success me-2"></i> Paystack API</p>
+            </div>
+            
+            <div class="tech-stack-item">
+                <h6>API Architecture:</h6>
+                <p class="mb-0"><i class="bi bi-check-lg text-success me-2"></i> Django REST Framework</p>
+            </div>
+            
+            <div class="tech-stack-item">
+                <h6>Version Control:</h6>
+                <p class="mb-0"><i class="bi bi-check-lg text-success me-2"></i> Git & GitHub</p>
             </div>
         </div>
 
         <!-- Future Improvements -->
-        <div class="file-box">
-            <h2><i class="bi bi-rocket-takeoff me-2"></i> Future Improvements</h2>
-            <p class="text-muted">Planned features for future development:</p>
+        <div class="content-section">
+            <h5><i class="bi bi-rocket-takeoff me-2"></i> Future Improvements</h5>
+            <p class="text-muted mb-3">Planned features for future development:</p>
             <div class="future-features">
                 <ul class="mb-0">
                     <li>Automated job matching system</li>
@@ -364,5 +499,25 @@
             <p class="mb-0">© 2025 Frankline Machage - Helawork Innovation | Dedan Kimathi University of Technology</p>
         </div>
     </div>
+
+    <script>
+        // Function to toggle document viewer visibility
+        function toggleViewer(viewerId) {
+            const viewer = document.getElementById(viewerId);
+            const isVisible = viewer.style.display === 'block';
+            
+            // Hide all viewers first
+            document.querySelectorAll('.document-viewer').forEach(v => {
+                v.style.display = 'none';
+            });
+            
+            // Toggle the clicked viewer
+            if (!isVisible) {
+                viewer.style.display = 'block';
+                // Scroll to the viewer
+                viewer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+        }
+    </script>
 </body>
-</html>
+</html> 
